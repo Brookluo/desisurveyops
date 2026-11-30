@@ -23,7 +23,7 @@ logger = get_logger()
 
 
 class TertiaryTileDesign(TertiaryTileDesignBase):
-    """Tertiary tile design for program 0062.
+    """Tertiary tile design for program 0064.
 
     Tiles are built from tile_ra, tile_dec, and obsconds in the yaml.
     Priorities come from the yaml.
@@ -79,7 +79,7 @@ class TertiaryTileDesign(TertiaryTileDesignBase):
         fns = {cfg["FN"] for cfg in self.samples.values()}
         if len(fns) != 1:
             raise ValueError(
-                "0062 expects every sample to start from the same combined catalog, found {}".format(
+                "0064 expects every sample to start from the same combined catalog, found {}".format(
                     sorted(fns)
                 )
             )
