@@ -87,6 +87,10 @@ def get_prognum_desc(prognum=None):
         59: {"TARGETS": "M31 DARK", "FIELD": "M31"},
         60: {"TARGETS": "M31 BRIGHT", "FIELD": "M31"},
         61: {"TARGETS": "XLG", "FIELD": "RA,DEC=270.1, 66.0"},
+        62: {"TARGETS": "XLG", "FIELD": "RA,DEC=270.1, 66.0"},
+        63: {"TARGETS": "XMM Run2 SV", "FIELD": "STEEL galaxies"},
+        64: {"TARGETS": "LAE/LBG", "FIELD": "XMM-LSS"},
+        65: {"TARGETS": "XLG", "FIELD": "RA,DEC=149.20, 72.62"},
     }
     if prognum is None:
         return myd
